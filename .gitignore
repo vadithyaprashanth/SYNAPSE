@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+*.env.local
+
+# Python AI Service
+ai_service/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated vector/FTS5 indexes (rebuilt via POST /rag/ingest or python ingestion)
+ai_service/data_index/
+
+# Node.js Express Backend
+backend/node_modules/
+backend/data/
+
+# React Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

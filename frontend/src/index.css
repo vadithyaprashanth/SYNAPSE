@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 dark:bg-slate-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400 dark:bg-slate-600;
+  }
+}
+
+.markdown-body table {
+  @apply w-full border-collapse my-3 text-xs sm:text-sm;
+}
+.markdown-body th,
+.markdown-body td {
+  @apply border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-left;
+}
+.markdown-body th {
+  @apply bg-slate-100 dark:bg-slate-800/80 font-semibold;
+}
+.markdown-body pre {
+  @apply bg-slate-900 text-slate-100 rounded-lg p-3 overflow-x-auto my-2 text-xs;
+}
+.markdown-body code {
+  @apply bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded text-xs font-mono;
+}
+.markdown-body pre code {
+  @apply bg-transparent p-0;
+}
+.markdown-body ul {
+  @apply list-disc pl-5 my-2 space-y-1;
+}
+.markdown-body ol {
+  @apply list-decimal pl-5 my-2 space-y-1;
+}
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  @apply font-semibold mt-3 mb-1.5 text-slate-900 dark:text-slate-100;
+}
+.markdown-body h2 {
+  @apply text-base;
+}
+.markdown-body h3 {
+  @apply text-sm;
+}
+.markdown-body p {
+  @apply my-1.5 leading-relaxed;
+}
