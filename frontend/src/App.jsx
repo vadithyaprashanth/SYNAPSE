@@ -300,7 +300,10 @@ function EnterpriseApp() {
   const investigationCitations = Array.from(investigationCitationsMap.values());
 
   return (
-    <div className="h-screen w-screen overflow-hidden flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div
+      className="h-screen w-screen overflow-hidden flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 bg-cover bg-center bg-no-repeat"
+      style={{ backgroundImage: "url('/bg-synapse.jpg')" }}
+    >
       <Sidebar
         conversations={conversations}
         activeConvId={activeConvId}

@@ -113,7 +113,7 @@ export default function ChatArea({
   const lastAssistantAbsoluteIdx = lastAssistantIdx === -1 ? -1 : messages.length - 1 - lastAssistantIdx;
 
   return (
-    <div className="flex-1 flex flex-col min-w-0 h-full bg-slate-50 dark:bg-slate-950">
+    <div className="flex-1 flex flex-col min-w-0 h-full bg-slate-50/85 dark:bg-slate-950/65 backdrop-blur-[2px]">
       {/* Top Bar */}
       <header className="px-4 py-3 border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
